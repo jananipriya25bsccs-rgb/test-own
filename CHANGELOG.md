@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f5cf6f8] - 2026-12-24 00:46:03 IST
+
+- **Progression**: `bdda6ba` --> `4848aae` --> `f5cf6f8`
+- **Old Commit Hash**: `bdda6ba`
+- **New Commit Hash**: `f5cf6f8`
+- **Timestamp (IST)**: `2026-12-24 00:46:03 IST`
+- **Commit Message**: `feat(m1): add core theme, models, persistence, navigation shell, and home screens`
+
+### Progression Summary
+Implemented TinyAuthors Milestone M1 under Source-Code/ (32 new files) alongside the refined IMPLEMENTATION_PLAN.md (33 files changed, +4542 / -98 lines).
+Added Material 3 light/dark themes, all 9 JSON-serializable data models, offline SharedPreferences persistence, 8 seed prompts, 2 seed stories, and AppState.
+Built the responsive NavigationBar/NavigationRail shell, WelcomeScreen, HomeDashboardScreen, ProfileSettingsScreen, M1 widgets, and unit/widget tests.
+flutter analyze, flutter test, and assets/screenshots/01-dashboard.png could not run because Flutter/Dart SDK is not installed (screenshot not captured).
+
+### Keylogger Report
+Latest keylog setup/keylogger/Windows/logs/2026-12-23__21-24-49.log (203 bytes, 21:25:13 IST) predates both the IMPLEMENTATION_PLAN.md edits and M1 coding session.
+Reconstructed text shows only a Windows Lock Screen event (21:24:49) and typing clearq (from cleqr[BACKSPACE][BACKSPACE]ar[BACKSPACE]q) in VS Code Welcome.
+No Source-Code/ edits, IMPLEMENTATION_PLAN.md changes, or git commit commands appear in this log, so it does not capture the session that produced f5cf6f8.
+
+---
+
 ## [bdda6ba] - 2026-12-23 23:00:35 IST
 
 - **Progression**: `0bc95d4` --> `bdda6ba`
